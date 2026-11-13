@@ -1,0 +1,237 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+    --primary: 215 65% 23%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 142 71% 35%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 15% 94%;
+    --muted-foreground: 215 15% 45%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 215 65% 15%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 20% 88%;
+    --input: 215 20% 88%;
+    --ring: 215 65% 23%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+  
+  html {
+    direction: rtl;
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    direction: rtl;
+  }
+
+  input, select, textarea, button {
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+  }
+}
+
+@layer components {
+  .school-sidebar {
+    background: linear-gradient(180deg, #0f2744 0%, #1a3a5c 50%, #0f2744 100%);
+  }
+  
+  .school-card {
+    @apply bg-white rounded-xl shadow-sm border border-border p-6;
+    transition: box-shadow 0.2s ease;
+  }
+  
+  .school-card:hover {
+    @apply shadow-md;
+  }
+  
+  .form-label {
+    @apply block text-sm font-semibold text-gray-700 mb-1;
+  }
+  
+  .form-input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white;
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+  }
+  
+  .form-input:disabled, .form-input[readonly] {
+    @apply bg-gray-50 text-gray-600 cursor-not-allowed;
+  }
+  
+  .btn-primary {
+    @apply px-6 py-2.5 bg-[#0f2744] text-white rounded-lg font-semibold text-sm hover:bg-[#1a3a5c] transition-colors;
+  }
+  
+  .btn-success {
+    @apply px-6 py-2.5 bg-[#16a34a] text-white rounded-lg font-semibold text-sm hover:bg-green-700 transition-colors;
+  }
+  
+  .btn-warning {
+    @apply px-6 py-2.5 bg-[#f59e0b] text-white rounded-lg font-semibold text-sm hover:bg-amber-600 transition-colors;
+  }
+  
+  .btn-danger {
+    @apply px-6 py-2.5 bg-red-600 text-white rounded-lg font-semibold text-sm hover:bg-red-700 transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-2.5 bg-gray-200 text-gray-700 rounded-lg font-semibold text-sm hover:bg-gray-300 transition-colors;
+  }
+  
+  .page-title {
+    @apply text-2xl font-bold text-[#0f2744] mb-6 flex items-center gap-3;
+  }
+  
+  .stat-card {
+    @apply bg-white rounded-xl p-5 shadow-sm border border-gray-100;
+  }
+  
+  .table-header {
+    @apply bg-[#0f2744] text-white;
+  }
+  
+  .table-row-even {
+    @apply bg-gray-50;
+  }
+  
+  .table-row-odd {
+    @apply bg-white;
+  }
+  
+  .sidebar-item {
+    @apply flex items-center gap-3 px-4 py-2.5 text-sm font-medium rounded-lg cursor-pointer transition-all;
+  }
+  
+  .sidebar-item-active {
+    @apply bg-[#f59e0b] text-[#0f2744] font-bold;
+  }
+  
+  .sidebar-item-inactive {
+    @apply text-blue-100 hover:bg-[#1a3a5c] hover:text-white;
+  }
+  
+  .section-header {
+    @apply bg-gradient-to-r from-[#0f2744] to-[#1a6b3c] text-white p-4 rounded-t-xl;
+  }
+  
+  .auto-field {
+    @apply bg-blue-50 border-blue-200 text-blue-800 font-semibold;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* ─── Palestine solidarity strip on top of page ─── */
+.palestine-strip {
+  background: linear-gradient(90deg, #000 25%, #fff 25% 50%, #007a3d 50% 75%, #ce1126 75%);
+  height: 4px;
+  width: 100%;
+}
+
+/* Print styles — ONLY certificate prints */
+@media print {
+  /* Hide everything */
+  body > *:not(#certificate-print-root) { display: none !important; }
+  
+  /* Ensure certificate shows */
+  #certificate-print-root {
+    display: block !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    z-index: 99999;
+  }
+  
+  .no-print, nav, header, aside, .school-sidebar,
+  [class*="Sidebar"], [class*="MainLayout"], [class*="Topbar"] {
+    display: none !important;
+  }
+  
+  @page {
+    size: A4;
+    margin: 8mm 6mm;
+  }
+  
+  body {
+    background: white;
+    font-size: 11px;
+  }
+  
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+}
+
+/* RTL specific fixes */
+.ltr-number {
+  direction: ltr;
+  text-align: left;
+  display: inline-block;
+}
+
+/* Animation classes */
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cairo font usage in textarea/inputs */
+.font-cairo {
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+}
+
+/* Hide scrollbar for quick prompt strip */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* PWA install banner */
+.pwa-install-banner {
+  @apply fixed bottom-4 left-4 right-4 bg-[#0f2744] text-white p-4 rounded-xl shadow-2xl z-50 flex items-center justify-between;
+}

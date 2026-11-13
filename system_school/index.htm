@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة المدرسة الذكي 🏫</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app" class="app-container">
+        <aside class="sidebar">
+            <div class="logo-section">
+                <div class="school-logo">🏫</div>
+                <h1>نظام إدارة المدرسة</h1>
+                <p class="subtitle">Smart School System</p>
+            </div>
+            
+            <nav class="menu">
+                <ul>
+                    <li><a href="#" onclick="showSection('dashboard')">📊 لوحة التحكم</a></li>
+                    <li><a href="#" onclick="showSection('students')">👥 الطلاب</a></li>
+                    <li><a href="#" onclick="showSection('fees')">💰 الرسوم المالية</a></li>
+                    <li><a href="#" onclick="showSection('marks')">📈 درجات الطلاب</a></li>
+                    <li><a href="#" onclick="showSection('attendance')">⏰ الحضور والغياب</a></li>
+                    <li><a href="#" onclick="showSection('library')">📚 المكتبة</a></li>
+                    <li><a href="#" onclick="showSection('reports')">📋 التقارير</a></li>
+                    <li><a href="#" onclick="showSection('achievements')">🏆 الإنجازات</a></li>
+                    <li><a href="#" onclick="showSection('settings')">⚙️ الإعدادات</a></li>
+                </ul>
+            </nav>
+            
+            <div class="footer-meta">
+                <div class="meta-item">
+                    <strong>👨‍💼 المهندس:</strong>
+                    <p>خالد سلمان</p>
+                </div>
+                <div class="meta-item">
+                    <strong>📧 البريد:</strong>
+                    <p>khalidsalman7140@gmail.com</p>
+                </div>
+                <div class="meta-item">
+                    <strong>📱 الهاتف:</strong>
+                    <p>783701365</p>
+                </div>
+                <div class="meta-item">
+                    <strong>🎓 التخصص:</strong>
+                    <p>ذكاء اصطناعي | مطور ويب</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <!-- لوحة التحكم -->
+            <section id="dashboard" class="section active">
+                <h2>📊 لوحة التحكم</h2>
+                <div class="dashboard-grid">
+                    <div class="card">
+                        <h3>👥 عدد الطلاب</h3>
+                        <p class="stat">0</p>
+                    </div>
+                    <div class="card">
+                        <h3>💰 إجمالي الرسوم</h3>
+                        <p class="stat">0 ريال</p>
+                    </div>
+                    <div class="card">
+                        <h3>📚 عدد الكتب</h3>
+                        <p class="stat">0</p>
+                    </div>
+                    <div class="card">
+                        <h3>✅ معدل الحضور</h3>
+                        <p class="stat">0%</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم الطلاب -->
+            <section id="students" class="section">
+                <h2>👥 إدارة الطلاب</h2>
+                <p>👋 مرحباً بك في قسم إدارة الطلاب</p>
+            </section>
+
+            <!-- قسم الرسوم -->
+            <section id="fees" class="section">
+                <h2>💰 الرسوم المالية</h2>
+                <p>إدارة الرسوم والفواتير</p>
+            </section>
+
+            <!-- قسم الدرجات -->
+            <section id="marks" class="section">
+                <h2>📈 درجات الطلاب</h2>
+                <p>إدارة درجات الطلاب والنتائج الأكاديمية</p>
+            </section>
+
+            <!-- قسم الحضور -->
+            <section id="attendance" class="section">
+                <h2>⏰ الحضور والغياب</h2>
+                <p>تسجيل حضور وغياب الطلاب</p>
+            </section>
+
+            <!-- قسم المكتبة -->
+            <section id="library" class="section">
+                <h2>📚 المكتبة</h2>
+                <p>إدارة مصادر المكتبة والكتب</p>
+            </section>
+
+            <!-- قسم التقارير -->
+            <section id="reports" class="section">
+                <h2>📋 التقارير</h2>
+                <p>استخراج التقارير والإحصائيات</p>
+            </section>
+
+            <!-- قسم الإنجازات -->
+            <section id="achievements" class="section">
+                <h2>🏆 الإنجازات</h2>
+                <div class="achievements-container">
+                    <div class="achievement-card">
+                        <div class="achievement-header">
+                            <h3>خالد سلمان</h3>
+                            <p>متخصص ذكاء اصطناعي | مطور ومبرمج</p>
+                        </div>
+                        <div class="achievement-content">
+                            <p>مطور متخصص في بناء الأنظمة الذكية وتطبيقات الويب المتقدمة. لديّ شغف كبير بتطوير حلول تقنية مبتكرة تحسّن من جودة الخدمات التعليمية.</p>
+                            <div class="contact-info">
+                                <p>📧 khalidsalman7140@gmail.com</p>
+                                <p>📱 783701365</p>
+                            </div>
+                            <div class="projects">
+                                <h4>🔗 الروابط:</h4>
+                                <ul>
+                                    <li><a href="https://github.com/khalidsalman7140-oss" target="_blank">GitHub Profile</a></li>
+                                    <li><a href="https://preview-react-9b0p2j-tnkjmbnvu7wfbqxmzvibky.onspace.build" target="_blank">The Legend Project</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم الإعدادات -->
+            <section id="settings" class="section">
+                <h2>⚙️ إعدادات النظام</h2>
+                <p>إدارة إعدادات النظام والبيانات الأساسية</p>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js').catch(() => {});
+        }
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>

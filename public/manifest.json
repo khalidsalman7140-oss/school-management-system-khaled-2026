@@ -1,0 +1,67 @@
+{
+  "name": "نظام إدارة مدرسة الإخلاص عزاب",
+  "short_name": "الإخلاص",
+  "description": "نظام إدارة مدرسة الإخلاص الذكي — قرية عزاب، مديرية قعطبة، محافظة الضالع، اليمن",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f2744",
+  "theme_color": "#0f2744",
+  "lang": "ar",
+  "dir": "rtl",
+  "orientation": "any",
+  "scope": "/",
+  "categories": ["education", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='192' height='192' viewBox='0 0 192 192'><rect width='192' height='192' rx='30' fill='%230f2744'/><text y='140' x='50' font-size='120' fill='%23f59e0b' font-family='Arial' font-weight='bold'>&#x625;</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 512 512'><rect width='512' height='512' rx='80' fill='%230f2744'/><text y='380' x='130' font-size='320' fill='%23f59e0b' font-family='Arial' font-weight='bold'>&#x625;</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgo=",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "لوحة التحكم"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "بوابة الطلاب",
+      "short_name": "الطلاب",
+      "url": "/student",
+      "description": "دخول بوابة الطلاب"
+    },
+    {
+      "name": "أخبار المدرسة",
+      "short_name": "الأخبار",
+      "url": "/news",
+      "description": "مستجدات وأخبار المدرسة"
+    },
+    {
+      "name": "إضافة طالب",
+      "short_name": "طالب جديد",
+      "url": "/students/add",
+      "description": "تسجيل طالب جديد"
+    }
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
