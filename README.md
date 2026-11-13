@@ -1,61 +1,108 @@
-# Welcome to your OnSpace project
+# نظام المدرسة الذكي | Smart School Management System
 
-## How can I edit this code?
+**نظام متكامل لإدارة المدارس والمؤسسات التعليمية**
 
-There are several ways of editing your application.
+**An Integrated School Management System**
 
-**Use OnSpace**
+---
 
-Simply visit the [OnSpace Project]() and start prompting.
+## 🇾🇪 نبذة عن المشروع | About
 
-Changes made via OnSpace will be committed automatically to this repo.
+نظام المدرسة الذكي هو تطبيق لإدارة العمليات المدرسية من خلال واجهة حديثة وسهلة الاستخدام، يهدف إلى تنظيم البيانات والعمليات التعليمية والإدارية في مكان واحد.
 
-**Use your preferred IDE**
+Smart School Management System is a modern application designed to organize school administration and educational operations through an intuitive interface.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in OnSpace.
+## ✨ التقنيات المستخدمة | Technologies
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
+- JavaScript
+- HTML5
+- CSS3
 
-Follow these steps:
+## 📚 أقسام النظام | System Modules
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+يتضمن المشروع صفحات وأقسامًا لإدارة العمليات المدرسية، ومنها:
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- لوحة التحكم | Dashboard
+- إدارة الطلاب | Student Management
+- الحضور والغياب | Attendance
+- الدرجات والنتائج | Marks & Results
+- الرسوم المدرسية | School Fees
+- المكتبة | Library
+- التقارير والإحصائيات | Reports & Analytics
+- المساعد الذكي | AI Assistant
+- بوابة الطلاب | Student Portal
+- الإعدادات | Settings
 
-# Step 3: Install the necessary dependencies.
-npm i
+## ⚙️ متطلبات التشغيل | Requirements
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+- Node.js
+- npm
+- متصفح حديث
+
+## 🚀 تشغيل المشروع محليًا | Local Setup
+
+```bash
+# تثبيت الحزم
+npm install
+
+# تشغيل وضع التطوير
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## 🏗️ بناء نسخة الإنتاج | Production Build
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+npm run build
+```
 
-**Use GitHub Codespaces**
+## 🌐 النشر والاستضافة | Deployment
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+يمكن نشر المشروع على منصات الاستضافة التي تدعم تطبيقات Vite، مثل:
 
-## What technologies are used for this project?
+- Render
+- Vercel
+- Netlify
 
-This project is built with:
+إعدادات البناء المقترحة:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- Build Command: `npm run build`
+- Publish Directory: `dist`
 
-## How can I deploy this project?
+## 📁 هيكل المشروع | Project Structure
 
-Simply open [OnSpace]() and click on Share -> Publish.
+```text
+src/
+├── components/
+├── hooks/
+├── lib/
+├── pages/
+├── types/
+├── App.tsx
+└── main.tsx
+
+public/
+system_school/
+package.json
+vite.config.ts
+README.md
+```
+
+## 👨‍💻 المالك والمطور | Owner & Developer
+
+**المهندس خالد سلمان**  
+**Eng. Khaled Salman**
+
+البريد الإلكتروني | Email:  
+**khalidsalman7140@gmail.com**
+
+## 📜 حقوق المشروع | Copyright
+
+جميع الحقوق محفوظة للمهندس خالد سلمان.
+
+All rights reserved to Eng. Khaled Salman.
+
